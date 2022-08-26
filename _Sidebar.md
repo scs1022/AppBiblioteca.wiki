@@ -1,6 +1,6 @@
 # Planeación
 * ## [Contrato](Firma_de_Contrato)
-* ## [Acta de Inicio](Firma de Acta de Inicio)
+* ## [Acta de Inicio](Firma_de_Acta_de_Inicio)
 ----
 # Análisis
 #### Diseño
