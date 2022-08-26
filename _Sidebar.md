@@ -1,7 +1,8 @@
 # Planeación
-* # [Contrato](Firma_de_Contrato)
+*## [Contrato](Firma_de_Contrato)
+* ## [Acta de Inicio](Ver_Acta)
 ----
-#### Análisis
+# Análisis
 #### Diseño
 #### Construcción
 #### Implementación
