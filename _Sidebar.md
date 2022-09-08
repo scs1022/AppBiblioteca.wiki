@@ -4,6 +4,7 @@
 * ## [Cronograma](Cronograma_Actividades)
 ----
 # Análisis
+* ## [Requerimientos](Acta_de_requerimientos)
 #### Diseño
 #### Construcción
 #### Implementación
