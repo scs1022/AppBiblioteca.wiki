@@ -1,3 +1,3 @@
 |---|
-|Código|Requerimientos|Usuario|Desarollador|
+|Código Requerimientos|> Usuario Desarollador|
 |---|
