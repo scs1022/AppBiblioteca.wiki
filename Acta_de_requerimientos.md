@@ -1,3 +1,2 @@
-|---|
-|Requerimientos|
+|Código|Requerimientos|Usuario|Desarollador|
 |---|
