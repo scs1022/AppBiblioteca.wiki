@@ -1,4 +1,4 @@
-`# Listado de Requerimientos`
+# Listado de Requerimientos
 
 |Código|Requerimiento ¿Qué?|¿Quién?|¿Cómo?|si/no||
 |------|--------------|-------|------------|----|---|
