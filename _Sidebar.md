@@ -6,5 +6,5 @@
 # Análisis
 * ## [Requerimientos](Acta_de_requerimientos)
 # Diseño
-#Construcción
-#Implementación
+# Construcción
+# Implementación
