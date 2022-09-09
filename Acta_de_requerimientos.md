@@ -1,6 +1,6 @@
 # Listado de Requerimientos
 
-|Código|Requerimiento ¿Qué?|¿Quién?|¿Cómo?|si/no||
+|Código|Requerimiento ¿Qué?|¿Quién?|¿Cómo?|SI/NO|¿?|
 |------|--------------|-------|------------|----|---|
 |RQ01|El usuario puede reservar libros y revistas generando una fecha limite de retiro, y entrega|El usuario|El desarrollador|||
 |RQ02|El usuario puede reservar libros y revistas generando una fecha limite de retiro, y entrega|El usuario|El desarrollador|||
