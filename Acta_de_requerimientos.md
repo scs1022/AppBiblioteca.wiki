@@ -11,4 +11,4 @@
 |RQ07|**Enviar** un correo electrónico si el usuario se pasa de la fecha de entrega y **generar** una multa por el retraso|Sistema|||
 |RQ08|**Gestionar** la lista de libros y articulos|Administrador||||
 |RQ09|Si se realiza la reserva, saber quien lo reserva, para ello **crear** un perfil de usuario|Usuario||||
-|RQ010|Si el usuario ya esta creado, permitirle **login** para visualizar su perfil|||||
+|RQ010|Si el usuario ya esta creado, permitirle **login** para visualizar su perfil|Sistema||||
