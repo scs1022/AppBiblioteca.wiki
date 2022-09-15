@@ -9,6 +9,6 @@
 |RQ05|Cuando se realice el retiro de los libros y revistas, **generar** una fecha limite de entrega|Sistema||||
 |RQ06|**Consultar** la fecha limite de entrega|Usuario||||
 |RQ07|**Enviar** un correo electrónico si el usuario se pasa de la fecha de entrega y **generar** una multa por el retraso|Sistema|||
-|RQ08|**Administrar** la lista de libros y articulos|Administrador||||
-|RQ09|El usuario puede reservar libros y revistas generando una fecha limite de retiro, y entrega|El usuario|El desarrollador|||
-|RQ010|El usuario puede reservar libros y revistas generando una fecha limite de retiro, y entrega|El usuario|El desarrollador|||
+|RQ08|**Gestionar** la lista de libros y articulos|Administrador||||
+|RQ09|Si se realiza la reserva, saber quien lo reserva, para ello **crear** un perfil de usuario|Usuario||||
+|RQ010|Si el usuario ya esta creado, permitirle **login** para visualizar su perfil|||||
