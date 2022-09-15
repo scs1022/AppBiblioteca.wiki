@@ -2,7 +2,7 @@
 
 |Código|Requerimiento ¿Qué?|¿Quién?|¿Cómo?|SI/NO|¿?|
 |------|--------------|-------|------------|----|---|
-|RQ01|**Listar** libros y revistas disponibles para reserva, mostrando las categorías|Usuario||||
+|RQ01|**Listar** libros y revistas disponibles para reserva, mostrando las categorías|Usuario|Desarrollo que permita mostrarle al usuario los libros y revistas que se tienen disponibles para reservar|||
 |RQ02|**Reservar** libros y revistas|Usuario||||
 |RQ03|**Generar** una fecha limite para recoger el libro o la revista, si se pasa de esta fecha perderá la reserva y se le notificara por correo electrónico|Sistema||||
 |RQ04|**Consultar** la fecha de retiro de los libros o revistas|Usuario||||
