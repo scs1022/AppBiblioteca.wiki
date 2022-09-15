@@ -4,7 +4,7 @@
 |------|--------------|-------|------------|----|---|
 |RQ01|Reservar libros y revistas|Usuario|Desarrollador|||
 |RQ02|Generar una fecha limite para recoger el libro o la revista, si se pasa de esta fecha perderá la reserva y se le notificara por correo electrónico|Sistema||||
-|RQ03|El usuario puede reservar libros y revistas generando una fecha limite de retiro, y entrega|El usuario|El desarrollador|||
+|RQ03|Consultar la fecha de retiro de los libros o revistas|Usuario||||
 |RQ04|El usuario puede reservar libros y revistas generando una fecha limite de retiro, y entrega|El usuario|El desarrollador|||
 |RQ05|El usuario puede reservar libros y revistas generando una fecha limite de retiro, y entrega|El usuario|El desarrollador|||
 |RQ06|El usuario puede reservar libros y revistas generando una fecha limite de retiro, y entrega|El usuario|El desarrollador|||
