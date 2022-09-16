@@ -1,7 +1,6 @@
 # Listado de Requerimientos
 
 |Código|Requerimiento ¿Qué?|¿Quién?|¿Cómo?|SI/NO|¿?|
-|------|--------------|-------|------------|----|---|
 |RQ01|**Listar** libros y revistas disponibles para reserva, mostrando las categorías|Usuario|Desarrollo que permita mostrarle al usuario los libros y revistas que se tienen disponibles para reservar|||
 |RQ02|**Reservar** libros y revistas|Usuario|Permitirle la reserva ya sea de libros o revistas, limitando a tres reservar por usuario |||
 |RQ03|**Generar** una fecha limite para recoger el libro o la revista, si se pasa de esta fecha perderá la reserva y se le notificara por correo electrónico|Sistema||||
