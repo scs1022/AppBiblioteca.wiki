@@ -13,4 +13,4 @@
 |RQ09|Si se realiza la reserva, saber quien lo reserva, para ello **crear** un perfil de usuario|Usuario||||
 |RQ010|Si el usuario ya esta creado, permitirle **Iniciar sesión** para visualizar su perfil|Sistema||||
 
-- [] ola
+- [ ] ola
