@@ -10,3 +10,5 @@
 |RQ06|**Consultar** la fecha limite de entrega Usuario El usuario podrá visualizar en su perfil los artículos que tiene prestados y la fecha que tiene que entrega el articulo||
 |RQ07|**Enviar** un correo electrónico si el usuario se pasa de la fecha de entrega y **generar** una multa por el retraso Sistema||
 |RQ08|El administrador podrá **Gestionar** la lista de libros y articulos, la gestión consiste en una sección en la cual podrá agregar libros y revistas nuevas, podrá penalizar a un usuario por incumplir las reglas de los préstamos de la biblioteca||
+
+[ x ]queria 
