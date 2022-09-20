@@ -9,6 +9,4 @@
 |RQ05|Cuando se realice el retiro de los libros y revistas, **generar** una fecha limite de entrega por parte del usuario Una vez generada el retiro del articulo por parte del usuario, se marcara el retiro, y a su vez se generará la fecha que tiene que entregar el articulo||
 |RQ06|**Consultar** la fecha limite de entrega Usuario El usuario podrá visualizar en su perfil los artículos que tiene prestados y la fecha que tiene que entrega el articulo||
 |RQ07|**Enviar** un correo electrónico si el usuario se pasa de la fecha de entrega y **generar** una multa por el retraso Sistema||
-|RQ08|**Gestionar** la lista de libros y articulos Administrador||
-|RQ09|Si se realiza la reserva, saber quien lo reserva, para ello **crear** un perfil de usuario Usuario||
-|RQ010|Si el usuario ya esta creado, permitirle **Iniciar sesión** para visualizar su perfil Sistema||
+|RQ08|El administrador podrá **Gestionar** la lista de libros y articulos, la gestión consiste en una sección en la cual podrá agregar libros y revistas nuevas, podrá penalizar a un usuario por incumplir las reglas de los préstamos de la biblioteca||
