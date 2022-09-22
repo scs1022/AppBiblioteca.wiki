@@ -2,4 +2,4 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-listarLibrosRevistas) | Listar libros y revistas   | Alta |
+| [CU01](CU01-listarLibrosRevistas) | Listar libros y revistas   | Media|
