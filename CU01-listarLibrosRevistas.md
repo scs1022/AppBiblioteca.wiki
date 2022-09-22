@@ -8,7 +8,7 @@
 | Descripción | Listar libros y revistas disponibles para reserva, mostrando las categorías de acuerdo a los géneros literarios disponibles en la biblioteca, permitiendo filtrar por categorías, autores y fechas de publicación |
 | Datos entrada| N/A |
 | Datos salida| Lista de libros y revistas disponibles |
-| Requerimiento  base  || Precondiciones  | N/A|
+| Requerimiento  base  |RQ01| Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
 | Autor | Santiago Cruz Santisteban - 22/09/2022 |
