@@ -17,16 +17,11 @@
 ## Flujo
 | Actor | Sistema|
 | -----| ---- |
-| 1. Hacer click sobre el botón "Listar" | 2. Listar los libros y revistas disponibles |
-| | 3. Validar las categorías seleccionadas que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+| 1. Hacer click sobre el botón "Listar" | |
+| 2. Verificar si se aplican filtros a la búsqueda |3.Listar los libros y revistas disponibles|
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
 | Servidor de aplicaciones no disponible | Verificar puerto y acceso.|
