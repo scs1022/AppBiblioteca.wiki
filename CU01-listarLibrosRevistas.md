@@ -10,7 +10,7 @@
 | Datos salida| Lista de libros y revistas disponibles |
 | Requerimiento  base  |RQ01| Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)%7C)
+| Mockup| ![Mockup rq01](https://user-images.githubusercontent.com/110855760/191873858-3e3a56a4-d999-4907-b612-a04ad16b5fda.jpeg)|
 | Autor | Santiago Cruz Santisteban - 22/09/2022 |
 
 ## Flujo
