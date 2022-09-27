@@ -17,8 +17,9 @@
 ## Flujo
 | Actor | Sistema|
 | -----| ---- |
-| 1. Hacer click sobre el botón "Reservar" | |
-| 2. Verificar si se aplican filtros a la búsqueda |3.Listar los libros y revistas disponibles|
+| 1. Hacer click sobre el botón "RESERVAR" | |
+| 2. Verificar si se tienen seleccionados al por lo menos un articulo |3.Realisar la reserva de el/los articulo/s|
+||4.Verificar si se realizó la reserva correctamente|
 
 ## Excepciones
 
