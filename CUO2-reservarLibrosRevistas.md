@@ -1,0 +1,27 @@
+# Reservar libros y revistas
+## Identificación
+
+| Campo| Información|
+| -----| ---- |
+| Actor | Usuario |
+| Nombre | Reservar libros y revistas |
+| Descripción | El usuario podrá Reservar libros y revistas, para ello dentro de la lista podrá seleccionar los artículos que desea reservar, luego de hacer la elección se tendrá un botón "RESERVAR" el cuál realizará la acción de reserva, a la cual pasarán varios escenarios, el usuario no tiene iniciada sesión o no tiene cuenta, para ello aparece la ventana para realizar el inicio de sesión o la creación de usuario. Para la creación de usuario se necesitará correo electrónico, contraseña, nombre completo, número de identificación y profesión, posterior al registro se verifica los artículos a reservar, con otro botón. En el caso que ya tenga iniciada, se genera la reserva, mostrando una ventana con los artículos, los datos del usuario, tales como nombre, identificación y correo electrónico, adicional la información de la fecha en la que se debe recoger los artículos. Al correo electrónico le llegará la información de la reserva (datos del usuario y fecha para recoger) |
+| Datos entrada| Correo electrónico, nombre completo, hora y fecha, identificación |
+| Datos salida| Lista de libros y revistas disponibles |
+| Requerimiento  base  |RQ02| 
+| Precondiciones  | RQ01 |
+| Postcondiciones | N/A |
+| Mockup| ![Mockup rq01](https://user-images.githubusercontent.com/110855760/191873858-3e3a56a4-d999-4907-b612-a04ad16b5fda.jpeg)|
+| Autor | Santiago Cruz Santisteban - 22/09/2022 |
+
+## Flujo
+| Actor | Sistema|
+| -----| ---- |
+| 1. Hacer click sobre el botón "Reservar" | |
+| 2. Verificar si se aplican filtros a la búsqueda |3.Listar los libros y revistas disponibles|
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| Servidor de aplicaciones no disponible | Verificar puerto y acceso.|
