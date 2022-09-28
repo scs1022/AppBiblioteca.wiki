@@ -25,5 +25,6 @@
 
 | Paso | Solución|
 | -----| ---- |
+|1. El usuario no esta registrado | Direccionar a la pagina de registro e ingreso|
 |3. El usuario no tiene artículos reservados |mostrar el mensaje "No tienes artículos en reserva"|
 | Servidor de aplicaciones no disponible | Verificar puerto y acceso.|
