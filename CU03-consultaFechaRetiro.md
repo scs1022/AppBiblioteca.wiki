@@ -5,7 +5,7 @@
 | -----| ---- |
 | Actor | Usuario |
 | Nombre | Consultar fecha de Retiro |
-| Descripción | En el perfil de usuario, este podrá Consultar la fecha de retiro de los libros o revistas que tiene en reserva, mostrando la información de los artículos que tiene reservados y pendientes por retirar, visualizando el plazo que tiene para realizar el retiro y la información de los artículos: título, autor/es, fecha de publicación y categoría|
+| Descripción | En el perfil de usuario, este podrá Consultar la fecha de retiro de los libros o revistas que tiene en reserva, a través de un botón "Mis Reservas", al darle clic, mostrar la información de los artículos que tiene reservados y pendientes por retirar, visualizando el plazo que tiene para realizar el retiro y la información de los artículos: título, autor/es, fecha de publicación y categoría|
 | Datos entrada| identificación |
 | Datos salida| Lista de libros y revistas disponibles |
 | Requerimiento  base  |RQ04| 
