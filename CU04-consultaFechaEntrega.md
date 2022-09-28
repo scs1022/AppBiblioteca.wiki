@@ -5,9 +5,9 @@
 | -----| ---- |
 | Actor | Usuario |
 | Nombre | Consultar fecha de Entrega|
-| Descripción | Consultar la fecha limite de entrega Usuario El usuario podrá visualizar en su perfil los artículos que tiene prestados y la fecha que tiene que entrega el articulo|
+| Descripción | Consultar la fecha limite de entrega, el usuario lo podrá visualizar en el perfil, al darle click en el botón "Mis Prestamos", una vez presionado se visualizará la lista de artículos que tiene en préstamo, mostrando fecha de retiro, información de los artículos, fecha de entrega|
 | Datos entrada| Identificación |
-| Datos salida| Lista de libros y revistas en préstamo, con la fecha máxima de entrega|
+| Datos salida| Lista de libros y revistas en préstamo, con la fecha máxima de entrega e información del articulo|
 | Requerimiento  base  |RQ04| 
 | Precondiciones  | RQ02 |
 | Postcondiciones | N/A |
@@ -18,13 +18,13 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Acceder a el perfil de usuario| |
-| 2. Dar click en "Mis Reservas" |3. Verificar que libros y revistas tiene reservados el usuario|
-||4. Imprimir las reservas que tiene el usuario|
+| 2. Dar click en "Mis Prestamos" |3. Verificar que libros y revistas tiene en préstamo el usuario|
+||4. Imprimir la información de los artículos que el usuario tiene en préstamo|
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 |1. El usuario no esta registrado | Direccionar a la pagina de registro e ingreso|
-|3. El usuario no tiene artículos reservados |mostrar el mensaje "No tienes artículos en reserva"|
+|3. El usuario no tiene artículos en préstamo | mostrar el mensaje "No tienes artículos en préstamo"|
 | Servidor de aplicaciones no disponible | Verificar puerto y acceso.|
