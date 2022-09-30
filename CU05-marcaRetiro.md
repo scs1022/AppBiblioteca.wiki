@@ -5,11 +5,11 @@
 | -----| ---- |
 | Actor | Usuario |
 | Nombre | Marcar Retiro|
-| Descripción | Consultar la fecha limite de entrega, el usuario lo podrá visualizar en el perfil, al darle click en el botón "Mis Prestamos", una vez presionado se visualizará la lista de artículos que tiene en préstamo, mostrando fecha de retiro, información de los artículos, fecha de entrega|
-| Datos entrada| Identificación |
+| Descripción | Cuando el usuario se acerque a retirar un articulo, el administrador marcará como hecho el retiro por parte del usuario. La manera como marcará el articulo como retirado desde el perfil del administrador tendrá la opción de buscar por el número de identificación del usuario los artículos que tenga por retirar, hará la selección y deberá presionar en el botón "Retiro", a lo cual el sistema generará una fecha máxima de entrega. Adicional a esto se genera el registro con los datos del usuario y del administrador que marco el retiro, fecha y hora del retiro.|
+| Datos entrada| Identificación usuario |
 | Datos salida| Lista de libros y revistas en préstamo, con la fecha máxima de entrega e información del articulo|
 | Requerimiento  base  |RQ04| 
-| Precondiciones  | RQ02 |
+| Precondiciones  | RQ10 |
 | Postcondiciones | N/A |
 | Mockup||
 | Autor | Santiago Cruz Santisteban - 22/09/2022 |
