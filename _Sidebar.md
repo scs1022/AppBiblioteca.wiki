@@ -5,6 +5,7 @@
 ----
 # Análisis
 * ## [Requerimientos](Acta_de_requerimientos)
+* ## [Diagrama Casos de Uso](Diagrama_Caso_Usos)
 * ## [Listado Casos de Uso](Listado_Caso_Usos)
 # Diseño
 # Construcción
