@@ -1,4 +1,3 @@
 |Diagrama|
 |--------|
-|![cosos de uso ](https://user-images.githubusercontent.com/110855760/193164996-632ca873-0292-4e66-8c7d-652ac9809991.png)|
-|
+|![cosos de uso  (1)](https://user-images.githubusercontent.com/110855760/193165057-49358e30-dbfd-40f6-ba72-7386e76dc839.png)|
