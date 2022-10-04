@@ -8,8 +8,8 @@
 | Descripción | En el perfil de usuario, este podrá Consultar la fecha de retiro de los libros o revistas que tiene en reserva, a través de un botón "Mis Reservas", al darle clic, mostrar la información de los artículos que tiene reservados y pendientes por retirar, visualizando el plazo que tiene para realizar el retiro y la información de los artículos: título, autor/es, fecha de publicación y categoría|
 | Datos entrada| identificación |
 | Datos salida| Lista de libros y revistas en reserva, pendientes por retiro, visualizando la fecha máxima de retiro|
-| Requerimiento  base  |RQ04| 
-| Precondiciones  | RQ02 |
+| Requerimiento  base  |[RQ04](Acta_de_requerimientos)| 
+| Precondiciones  | [RQ02](Acta_de_requerimientos) |
 | Postcondiciones | N/A |
 | Mockup||
 | Autor | Santiago Cruz Santisteban - 22/09/2022 |
