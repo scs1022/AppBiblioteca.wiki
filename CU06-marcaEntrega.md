@@ -7,8 +7,8 @@
 | Nombre | Marcar entrega|
 | Descripción | Cuando el usuario se acerque a entregar un articulo, el administrador marcará como entregado el articulo por parte del usuario, desde el perfil de administrador tendrá un apartado para registrar la entrega del usuario, deberá digitar la identificación del usuario y allí le aparecerá la lista de artículos que el usuario tiene pendiente por entregar, selecciona el articulo, y marca en el botón "Entrega", se deberá guardar el registro con los datos del usuario y del administrador junto con la fecha y hora en la que se realizo la entrega. Si el usuario se pasa de la fecha de entrega, y se acerca a realizar dicha entrega, junto con la marca de entregado se le genera la penalización, ya sea una multa o una baneo por un determinado tiempo|
 | Datos salida| Información del artuculo que se marca como retirado, junto con los datos del usuario y el id del administrador que realiza la entrega|
-| Requerimiento  base  |[RQ11](Acta_de_requerimientos)| 
-| Precondiciones  | [RQ10](Acta_de_requerimientos) |
+| Requerimiento  base  |[RQ10](Acta_de_requerimientos)| 
+| Precondiciones  | [RQ09](Acta_de_requerimientos) |
 | Postcondiciones |  |
 | Mockup||
 | Autor | Santiago Cruz Santisteban - 22/09/2022 |
