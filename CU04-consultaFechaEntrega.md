@@ -8,8 +8,8 @@
 | Descripción | Consultar la fecha limite de entrega, el usuario lo podrá visualizar en el perfil, al darle click en el botón "Mis Prestamos", una vez presionado se visualizará la lista de artículos que tiene en préstamo, mostrando fecha de retiro, información de los artículos, fecha de entrega|
 | Datos entrada| Identificación |
 | Datos salida| Lista de libros y revistas en préstamo, con la fecha máxima de entrega e información del articulo|
-| Requerimiento  base  |RQ04| 
-| Precondiciones  | RQ02 |
+| Requerimiento  base  |[RQ04](Acta_de_requerimientos)| 
+| Precondiciones  | [RQ02](Acta_de_requerimientos) |
 | Postcondiciones | N/A |
 | Mockup||
 | Autor | Santiago Cruz Santisteban - 22/09/2022 |
