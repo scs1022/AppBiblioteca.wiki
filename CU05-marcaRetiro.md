@@ -19,11 +19,11 @@
 | -----| ---- |
 | 1. Acceder a el perfil de Administrador| |
 | 2. Dar click en "Marcar Retiro" |3. Verificar que libros y revistas tiene el usuario para retirar|
-||4. Imprimir la información de los artículos que el usuario retira, con la información del articulo, usuario y daministrador|
+||4. Imprimir la información de los artículos que el usuario retira, con la información del articulo, usuario y administrador|
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|3. El usuario no tiene artivulos por retirar | Mostrar en pantalla en mensaje "Este usuario no cuenta con articulos disponibles para retiro"|
+|3. El usuario no tiene articulos por retirar | Mostrar en pantalla en mensaje "Este usuario no cuenta con articulos disponibles para retiro"|
 | Servidor de aplicaciones no disponible | Verificar puerto y acceso.|
