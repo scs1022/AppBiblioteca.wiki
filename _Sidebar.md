@@ -8,5 +8,6 @@
 * ## [Diagrama Casos de Uso](Diagrama_Caso_Usos)
 * ## [Listado Casos de Uso](Listado_Caso_Usos)
 # Diseño
+* ## [Diagrama Conceptual](DiagramaConceptual)
 # Construcción
 # Implementación
