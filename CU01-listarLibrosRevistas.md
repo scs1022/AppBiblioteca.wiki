@@ -11,7 +11,7 @@
 | Requerimiento  base  |[RQ01](Acta_de_requerimientos)| 
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![Mockup cu01](https://user-images.githubusercontent.com/110855760/196510678-dedc82fb-0276-4116-9e5c-de73d0291af5.jpg)|
+| Mockup|![Mockup cu01_02](https://user-images.githubusercontent.com/110855760/196511469-c680bcae-214a-4a5e-90d8-aa734987a922.jpg) ![Mockup cu01](https://user-images.githubusercontent.com/110855760/196510678-dedc82fb-0276-4116-9e5c-de73d0291af5.jpg)|
 | Autor | Santiago Cruz Santisteban - 22/09/2022 |
 
 ## Flujo
