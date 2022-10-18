@@ -11,7 +11,7 @@
 | Requerimiento  base  |[RQ04](Acta_de_requerimientos)| 
 | Precondiciones  | [RQ02](Acta_de_requerimientos) |
 | Postcondiciones | N/A |
-| Mockup||
+| Mockup|![Mockup cu03](https://user-images.githubusercontent.com/110855760/196515389-29601f5d-dcb4-4a31-bfb4-c892b836ef14.jpg)|
 | Autor | Santiago Cruz Santisteban - 22/09/2022 |
 
 ## Flujo
