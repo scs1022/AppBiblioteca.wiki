@@ -2,4 +2,4 @@
 
 |Diagrama|
 |-|
-|![Diagrama Conceptual](https://user-images.githubusercontent.com/110855760/194421771-e7979cf1-6b32-47cc-b68f-61324a80b66e.png)|
+|![modelo de dominio](https://user-images.githubusercontent.com/110855760/200479942-3fa95ac7-223a-4d21-be3c-7b320ba27a23.png)
