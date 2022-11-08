@@ -5,7 +5,7 @@ Aplicación para gestionar los libros y revistas de una Biblioteca, en la cual s
 generando una fecha para recoger y entregar. Mediante correo electrónico notificar cuando se
 pase de la fecha de entrega.
 
-_Elaborado por: Santiago Cruz Santisteban_
+Elaborado por: _**Santiago Cruz Santisteban**_
 
 [Universidad Central](https://www.ucentral.edu.co/)
 
