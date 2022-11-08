@@ -1,4 +1,5 @@
 Welcome to the AppBiblioteca wiki!
+Proyecto educativo de la materia Ingenieria de Software I, periodo 2022-2
 
 **Objeto del proyecto:**
 Aplicación para gestionar los libros y revistas de una Biblioteca, en la cual se pueda reservar,
