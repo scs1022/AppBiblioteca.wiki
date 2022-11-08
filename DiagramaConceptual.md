@@ -1,4 +1,4 @@
-# Diagrama Conceptual
+# Diagrama De Dominio
 
 |Diagrama|
 |-|
