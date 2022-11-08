@@ -9,6 +9,6 @@
 * ## [Listado Casos de Uso](Listado_Caso_Usos)
 # Diseño
 * ## [Diagrama Entidades](DiagramaEntidades)
-* ## [Diagrama de Dominio](DiagramaConceptual)
+* ## [Diagrama de Dominio](DiagramaDominio)
 # Construcción
 # Implementación
